@@ -1,0 +1,16 @@
+2025-08-14T19:36:19.859+05:30  INFO 666296 --- [tictactoe] [main] t.tictactoe.TictactoeApplication         : Starting TictactoeApplication using Java 21.0.6 with PID 666296 (/var/www/html/other/sprint-sessions/tictactoe/target/classes started by rakeshd in /var/www/html/other/sprint-sessions/tictactoe)
+2025-08-14T19:36:19.862+05:30  INFO 666296 --- [tictactoe] [main] t.tictactoe.TictactoeApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T19:36:20.416+05:30  INFO 666296 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-14T19:36:20.417+05:30  INFO 666296 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-14T19:36:20.417+05:30  INFO 666296 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-14T19:36:20.418+05:30  INFO 666296 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-14T19:36:20.418+05:30  INFO 666296 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-14T19:36:20.536+05:30  INFO 666296 --- [tictactoe] [main] t.tictactoe.TictactoeApplication         : Started TictactoeApplication in 1.05 seconds (process running for 1.363)
+2025-08-14T21:35:06.493+05:30  INFO 17952 --- [tictactoe] [main] t.tictactoe.TictactoeApplication         : Starting TictactoeApplication using Java 21.0.6 with PID 17952 (/var/www/html/other/sprint-sessions/tictactoe/target/classes started by rakeshd in /var/www/html/other/sprint-sessions/tictactoe)
+2025-08-14T21:35:06.494+05:30  INFO 17952 --- [tictactoe] [main] t.tictactoe.TictactoeApplication         : No active profile set, falling back to 1 default profile: "default"
+2025-08-14T21:35:07.392+05:30  INFO 17952 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-14T21:35:07.393+05:30  INFO 17952 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 3
+2025-08-14T21:35:07.393+05:30  INFO 17952 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-14T21:35:07.394+05:30  INFO 17952 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-14T21:35:07.394+05:30  INFO 17952 --- [tictactoe] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-14T21:35:07.526+05:30  INFO 17952 --- [tictactoe] [main] t.tictactoe.TictactoeApplication         : Started TictactoeApplication in 1.703 seconds (process running for 2.201)
